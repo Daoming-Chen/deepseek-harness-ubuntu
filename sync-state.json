@@ -1,8 +1,8 @@
 {
   "failedCandidate": {
-    "commit": "22a53e17f6b4c38096bfa655da76c46f2f9887b3",
-    "version": "0.3.0-rc.4",
+    "commit": "42235f1263a2e7bd2e07617d27f498dcbb77a261",
+    "version": "0.3.0-rc.5",
     "buildInputsHash": "21822dbbb0a2f0ad65030d7268150f09d8f61136d905a9a04dedc3d72b25346b",
-    "failedAt": "2026-12-17T15:55:14.702186+00:00"
+    "failedAt": "2026-12-23T10:30:58.928622+00:00"
   }
 }
